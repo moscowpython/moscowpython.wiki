@@ -21,3 +21,11 @@ Some useful commands.
 ## Collectstatic
 
     heroku run python manage.py collectstatic --noinput
+
+
+## Copy production db to staging
+
+    heroku addons:add pgbackups --remote staging
+    heroku addons:add pgbackups --remote production
+    heroku pgbackups:capture --remote production
+    heroku pgbackups:restore DATABASE `heroku pgbackups:url --remote production` --remote staging
