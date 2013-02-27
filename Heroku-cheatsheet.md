@@ -16,3 +16,8 @@ Some useful commands.
 
     $ heroku ps:scale web=0
     Scaling web processes... done, now running 0
+
+
+## Collectstatic
+
+    heroku run python manage.py collectstatic --noinput
