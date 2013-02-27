@@ -1,5 +1,9 @@
 Some useful commands.
 
+## Deploy staging
+
+git push staging master
+
 ## Add new instance for git deploy
 
 ```bash
