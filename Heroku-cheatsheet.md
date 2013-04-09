@@ -22,6 +22,9 @@ Some useful commands.
 
     heroku run python manage.py collectstatic --noinput
 
+## Migrate
+
+    heroku run python manage.py migrate --noinput
 
 ## Copy production db to staging
 
