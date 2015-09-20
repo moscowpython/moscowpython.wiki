@@ -28,7 +28,5 @@ Some useful commands.
 
 ## Copy production db to staging
 
-    heroku addons:add pgbackups --remote staging
-    heroku addons:add pgbackups --remote production
-    heroku pgbackups:capture --remote production
-    heroku pgbackups:restore DATABASE `heroku pgbackups:url --remote production` --remote staging
+    heroku pg:backups capture --app=moscowdjango
+    heroku pg:backups restore `heroku pg:backups public-url --app=moscowdjango -q` DATABASE --app=moscowdjango-staging
